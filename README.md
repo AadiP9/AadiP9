@@ -1,16 +1,27 @@
-## Hi there 👋
+# Aryaman
 
-<!--
-**AadiP9/AadiP9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third year B.Tech student (CSE, Data Science). I build AI assisted testing tools and apply ML to practical problems.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**PsychicTells AI Test Agent**
+Playwright and Python framework with Gemini-based test generation, self-healing selectors, and GitHub Actions pipelines. 120 tests across multiple sites, with a configuration guide and full project documentation.
+
+**ECG Arrhythmia**
+
+
+**AI Website Builder**
+
+
+## Stack
+
+Python, Playwright, GitHub Actions, REST APIs
+
+## Experience
+
+AI Testing Agent developer, Dastek / PsychicTells
+
+## Contact
+
+Email: parashararyaman18@gmail.com
+LinkedIn: https://www.linkedin.com/in/aryaman-parashar-btech/
