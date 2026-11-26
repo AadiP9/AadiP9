@@ -10,7 +10,7 @@ Playwright and Python framework with Gemini-based test generation, self-healing 
 **ECG Arrhythmia**
 
 
-**AI Website Builder**
+**MysteryStudio**
 
 
 ## Stack
